@@ -487,4 +487,4 @@ else:
     st.info("The walk-forward simulation is not available because data is missing or there are no valid cutoffs.")
 
 st.markdown("---")
-st.caption("Developed by [Camachuelo](https://github.com/CamachueloPrograming)")
+st.caption("Developed by [Álvaro Cavero Miguel](https://github.com/alvaro-cavero-miguel)")
